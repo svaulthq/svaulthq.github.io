@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Svault demos</title>
+<style>
+:root{--bg:#F6F0DF;--ink:#1C1838;--muted:#5E5878;--line:#DDD3B8;--card:#FFFBEF}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1838;--ink:#F3EEDC;--muted:#B8B2D8;--line:#433D78;--card:#2A2550}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 16px}
+h1{font-size:32px;margin:0 0 8px}p{color:var(--muted);margin:0 0 28px}
+a.kit{display:block;padding:18px 20px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;margin-bottom:12px}
+a.kit strong{display:block;font-size:20px}a.kit span{color:var(--muted)}
+footer{margin-top:36px;color:var(--muted);font-size:15px}footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<h1>Try the starter kits</h1>
+<p>Each demo is the kit's own app, running in your browser on sample data. The first visit downloads about 14 MB.</p>
+<a class="kit" href="streakkit/"><strong>StreakKit</strong><span>Keep New Year resolutions, with streaks, levels and Pip.</span></a>
+<footer>The kits are on <a href="https://svault.gumroad.com">svault.gumroad.com</a>.</footer>
+</main>
+</body>
+</html>
