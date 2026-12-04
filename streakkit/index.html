@@ -10,6 +10,10 @@
 </head>
 <body>
     <div id="composeTarget"></div>
+    <script type="application/javascript">
+        const frame = window.requestAnimationFrame.bind(window);
+        window.requestAnimationFrame = callback => frame(time => callback(time));
+    </script>
     <script type="application/javascript" src="webApp.js"></script>
 </body>
 </html>
